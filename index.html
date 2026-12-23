@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Beat Breaker</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="game-container">
+    <div class="game-stage">
+      <header class="hud" aria-label="Game status">
+        <div class="hud-stats">
+          <div class="hud-item">
+            <span class="hud-label">Score</span>
+            <span id="scoreValue" class="hud-value">0</span>
+          </div>
+          <div class="hud-item">
+            <span class="hud-label">Timer</span>
+            <span id="timerValue" class="hud-value">00:00</span>
+          </div>
+          <div class="hud-item">
+            <span class="hud-label">Level</span>
+            <span id="levelValue" class="hud-value">1</span>
+          </div>
+        </div>
+
+        <div id="beatIndicator" class="beat-indicator" aria-label="Beat indicator">
+          <span id="beatDot" class="beat-dot"></span>
+          <span class="beat-label">Beat</span>
+        </div>
+      </header>
+
+      <div class="canvas-wrapper">
+        <canvas id="gameCanvas" width="800" height="600"></canvas>
+
+        <div id="startScreen" class="overlay">
+          <h1 class="game-title">BEAT BREAKER</h1>
+          <button id="startButton" class="start-button" type="button">
+            Start Game
+          </button>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <script src="game.js"></script>
+</body>
+</html>
